@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    
+  <title>Urvil Shah - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1 id="typed"></h1>
+        <nav>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="toggle-theme" onclick="toggleTheme()"> <i class="fas fa-adjust"></i></button></li>
+          </ul>
+        </nav>
+      </header>
+    
+      <section id="about" class="fade-in"><h2>About Me</h2><p>Hello! My name is <strong>Urvil Shah</strong>, a passionate <strong>Web Developer</strong>. I'm currently pursuing a Bachelor of Science in Information Technology from KPB Hinduja College of Commerce. I love creating engaging, performant websites and web apps that are both functional and beautiful. I thrive in environments that challenge me to grow and learn new things.</p>
+        <div class="download"><a href="Urvil_Resume.pdf" class="resume-btn" download>show Resume</a></div></section>
+    
+      <section id="projects" class="fade-in"><h2>My Projects</h2>
+        <div class="project">
+          <h3><i class="fas fa-globe"></i> Portfolio Website</h3>
+          <ul>
+            <li>Built with HTML, CSS, and JavaScript.</li>
+            <li>Includes theme toggle and animations.</li>
+            <li>Contact form with interactive feedback.</li>
+          </ul>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-shopping-bag"></i> Male Fashion E-Commerce Website</h3>
+          <ul>
+            <li>Frontend fashion shopping interface.</li>
+            <li>Simple navigation and modern UI.</li>
+            <li>Fully responsive for all devices.</li>
+          </ul>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-car"></i> Car Game</h3>
+          <ul>
+            <li>Arcade-style JavaScript game.</li>
+            <li>Basic car movement and collision logic.</li>
+            <li>Tracks and stores high scores.</li>
+          </ul>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-tasks"></i> Task Manager App</h3>
+          <ul>
+            <li>Built with React.js for daily planning.</li>
+            <li>Uses hooks and localStorage.</li>
+            <li>Interactive task status toggle.</li>
+          </ul>
+        </div>
+        <div class="project">
+          <h3><i class="fas fa-university"></i> College Management System</h3>
+          <ul>
+            <li>Work in progress backend + frontend.</li>
+            <li>Handles students, faculty, and grading.</li>
+            <li>Admin dashboard under development.</li>
+          </ul>
+        </div>
+      </section>
+    
+      <section id="skills" class="fade-in"><h2>Skills</h2>
+        <div class="skills">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Node.js</span><span>Git & GitHub</span><span>Responsive Design</span><span>UI/UX</span>
+        </div>
+      </section>
+    
+      <section id="contact" class="fade-in"><h2>Contact Me</h2>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    
+      <footer><p>&copy; 2025 Urvil Shah. All rights reserved.</p></footer>
+     
+      <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="index.js"></script>
+</body>
+</html>
